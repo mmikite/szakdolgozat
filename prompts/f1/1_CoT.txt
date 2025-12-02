@@ -1,0 +1,26 @@
+A feladat a Chinook SQLite adatbázishoz kapcsolódik. Először gondold végig lépésről lépésre, hogyan állítod elő a helyes SQL-lekérdezést, majd csak a kész SQL-t add vissza.
+
+Adatbázisséma:
+Album(AlbumId, Title, ArtistId)
+Artist(ArtistId, Name)
+Customer(CustomerId, FirstName, LastName, Company, Address, City, State, Country, PostalCode, Phone, Fax, Email, SupportRepId)
+Employee(EmployeeId, LastName, FirstName, Title, ReportsTo, BirthDate, HireDate, Address, City, State, Country, PostalCode, Phone, Fax, Email)
+Genre(GenreId, Name)
+Invoice(InvoiceId, CustomerId, InvoiceDate, BillingAddress, BillingCity, BillingState, BillingCountry, BillingPostalCode, Total)
+InvoiceLine(InvoiceLineId, InvoiceId, TrackId, UnitPrice, Quantity)
+MediaType(MediaTypeId, Name)
+Playlist(PlaylistId, Name)
+PlaylistTrack(PlaylistId, TrackId)
+Track(TrackId, Name, AlbumId, MediaTypeId, GenreId, Composer, Milliseconds, Bytes, UnitPrice)
+
+Feladat (lépésenkénti gondolkodás szükséges):
+1. Szűrd le azokat a számlákat, amelyeket 2009 vagy 2010 első negyedévében (január 1.–március 31.) állítottak ki.
+2. Minden számla esetén jelenjen meg az eredeti összeg (Total).
+3. Számolj egy új oszlopot Total_HUF néven: Total * 337.95 (1 USD = 337,95 HUF).
+4. Számolj egy EU oszlopot: ha BillingCountry egyike Argentina, United States, Canada, Australia értékeknek → 'non-EU', különben → 'EU'.
+5. Számolj egy Due date oszlopot, amely InvoiceDate + 8 nap.
+6. Biztosítsd, hogy a lekérdezés soronként egy számlát adjon, ne legyenek duplikátumok.
+7. Rendezd az eredményt a Due date szerint csökkenő (DESC) sorrendbe.
+8. Használj SQLite-kompatibilis szintaxist és dátumfüggvényeket (pl. DATE(..., '+8 day')). Az oszlopaliasokat pontosan nevezd el: Total_HUF, EU, "Due date".
+
+Gondold át lépésről lépésre a SELECT-et, kifejezéseket, szűrést és ORDER BY-t, majd add vissza csak a végső SQL utasítást.

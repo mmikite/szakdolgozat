@@ -1,0 +1,12 @@
+# Python cache fájlok
+__pycache__/
+*.pyc
+
+# Környezeti változók
+.env
+.venv
+venv/
+
+# Ideiglenes fájlok
+.DS_Store
+.vscode/

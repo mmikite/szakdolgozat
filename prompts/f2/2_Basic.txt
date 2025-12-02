@@ -1,0 +1,13 @@
+Készíts egy SQL-lekérdezést a Chinook adatbázishoz a következő feladat alapján.
+
+Feladat: 
+a.) A lista tartalmazza az előadó nevét, az album címét és műfaját. Ügyelj arra, hogy a lista 
+minden albumot tartalmazzon, függetlenül attól, hogy a műfaj ki van-e töltve! Nevezd el az 
+oszlopokat értelemszerűen: Artist name, Album type, Genre name 
+b.) A lista ne tartalmazzon ismétlődéseket!
+c.) Ahol a műfaj nincs kitöltve, ott az oszlop helyén az "ismeretlen" szöveg jelenjen meg.
+d.) Egy külön oszlopban tüntessük fel a zeneszerzőt is (Composer), de csak akkor, ha nem 
+egyezik meg az előadóval. Ha megegyezik, a "<same>" szöveget tüntessük fel.
+e.) Rendezzük a listát az előadó neve, majd az album címe szerint
+
+Csak az SQL-lekérdezést add vissza.

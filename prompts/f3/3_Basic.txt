@@ -1,0 +1,15 @@
+Készíts egy SQL-lekérdezést a Chinook adatbázishoz a következő feladat alapján.
+
+Feladat: 
+a) A lista tartalmazza az előadó nevét és az album címét. 
+b) Egy új oszlopban tüntessük fel albumom található trackek teljes hosszának percben vett 
+összegét. A hossz ezredmásodpercben van megadva, ebből könnyedén kiszámítható. Az 
+eredmény legyen 1 tizedesre kerekítve. (Ügyelj arra, hogy a milliseconds oszlop egész szám, 
+az osztásnál egész szám és egész szám hányadosa egész szám, ami adatvesztéshez vezethet). 
+c) A figyelembe vett sorok közül szűrjük ki azokat, amelyeknél az egységár nagyobb, mint egy 
+dollár.
+d) Egy külön oszlopban tüntessük fel, hogy hány darab zeneszám található az albumon.
+e) Az eredményből távolítsuk el azokat az albumokat, amelyeken kevesebb, mint 5 zeneszám 
+található
+
+Csak az SQL-lekérdezést add vissza.

@@ -1,0 +1,26 @@
+A feladat a Chinook SQLite adatbázishoz kapcsolódik. Először gondold végig lépésről lépésre, hogyan állítod elő a helyes SQL-lekérdezést, majd csak a kész SQL-t add vissza.
+
+Adatbázisséma:
+Album(AlbumId, Title, ArtistId)
+Artist(ArtistId, Name)
+Customer(CustomerId, FirstName, LastName, Company, Address, City, State, Country, PostalCode, Phone, Fax, Email, SupportRepId)
+Employee(EmployeeId, LastName, FirstName, Title, ReportsTo, BirthDate, HireDate, Address, City, State, Country, PostalCode, Phone, Fax, Email)
+Genre(GenreId, Name)
+Invoice(InvoiceId, CustomerId, InvoiceDate, BillingAddress, BillingCity, BillingState, BillingCountry, BillingPostalCode, Total)
+InvoiceLine(InvoiceLineId, InvoiceId, TrackId, UnitPrice, Quantity)
+MediaType(MediaTypeId, Name)
+Playlist(PlaylistId, Name)
+PlaylistTrack(PlaylistId, TrackId)
+Track(TrackId, Name, AlbumId, MediaTypeId, GenreId, Composer, Milliseconds, Bytes, UnitPrice)
+
+Feladat (lépésenkénti gondolkodás szükséges):
+1. Határozd meg, mely táblákat kell összekapcsolni ahhoz, hogy minden album egyszer megjelenjen, még akkor is, ha a hozzá tartozó track-ekhez nincs műfaj rendelve.
+2. Tervezz olyan JOIN-szerkezetet, amely biztosítja, hogy **minden album** szerepeljen (függetlenül a műfaj meglététől).
+3. Gondold végig, hogyan szerepeltessük az előadó nevét, az album címét (Album type), és a műfaj nevét (Genre name) — a hiányzó műfajok helyett jelenjen meg a `"ismeretlen"` szó.
+4. Döntsd el, hogyan számolod ki a Composer oszlop értékét: ha a Composer megegyezik az előadó nevével, akkor a `"<same>"` érték jelenjen meg, különben a Composer értéke.
+5. Biztosítsd, hogy a lekérdezés ne adjon vissza duplikált sorokat (egy album csak egyszer szerepeljen).
+6. Adj pontos aliasokat az oszlopoknak: `Artist name`, `Album type`, `Genre name`, `Composer`.
+7. Rendezd az eredményt előadó neve (`Artist name`) szerint, majd album címe (`Album type`) szerint.
+8. Használj SQLite-kompatibilis szintaxist (pl. `LEFT JOIN`, `COALESCE`, `CASE WHEN`, stb.).
+
+Gondold át lépésről lépésre a SELECT-et, kifejezéseket, szűréseket, majd add vissza csak a végső SQL utasítást.

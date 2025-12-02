@@ -1,0 +1,27 @@
+Készíts egy SQL-lekérdezést a Chinook adatbázishoz a következő feladat és adatbázis séma alapján.
+
+Album(AlbumId, Title, ArtistId)
+Artist(ArtistId, Name)
+Customer(CustomerId, FirstName, LastName, Company, Address, City, State, Country, PostalCode, Phone, Fax, Email, SupportRepId)
+Employee(EmployeeId, LastName, FirstName, Title, ReportsTo, BirthDate, HireDate, Address, City, State, Country, PostalCode, Phone, Fax, Email)
+Genre(GenreId, Name)
+Invoice(InvoiceId, CustomerId, InvoiceDate, BillingAddress, BillingCity, BillingState, BillingCountry, BillingPostalCode, Total)
+InvoiceLine(InvoiceLineId, InvoiceId, TrackId, UnitPrice, Quantity)
+MediaType(MediaTypeId, Name)
+Playlist(PlaylistId, Name)
+PlaylistTrack(PlaylistId, TrackId)
+Track(TrackId, Name, AlbumId, MediaTypeId, GenreId, Composer, Milliseconds, Bytes, UnitPrice)
+
+Feladat:
+a) A lista tartalmazza az előadó nevét és az album címét. 
+b) Egy új oszlopban tüntessük fel albumom található trackek teljes hosszának percben vett 
+összegét. A hossz ezredmásodpercben van megadva, ebből könnyedén kiszámítható. Az 
+eredmény legyen 1 tizedesre kerekítve. (Ügyelj arra, hogy a milliseconds oszlop egész szám, 
+az osztásnál egész szám és egész szám hányadosa egész szám, ami adatvesztéshez vezethet). 
+c) A figyelembe vett sorok közül szűrjük ki azokat, amelyeknél az egységár nagyobb, mint egy 
+dollár.
+d) Egy külön oszlopban tüntessük fel, hogy hány darab zeneszám található az albumon.
+e) Az eredményből távolítsuk el azokat az albumokat, amelyeken kevesebb, mint 5 zeneszám 
+található
+
+Csak az SQL-lekérdezést add vissza.

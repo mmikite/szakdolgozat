@@ -1,0 +1,25 @@
+Készíts egy SQL-lekérdezést a Chinook adatbázishoz a következő feladat és adatbázis séma alapján.
+
+Album(AlbumId, Title, ArtistId)
+Artist(ArtistId, Name)
+Customer(CustomerId, FirstName, LastName, Company, Address, City, State, Country, PostalCode, Phone, Fax, Email, SupportRepId)
+Employee(EmployeeId, LastName, FirstName, Title, ReportsTo, BirthDate, HireDate, Address, City, State, Country, PostalCode, Phone, Fax, Email)
+Genre(GenreId, Name)
+Invoice(InvoiceId, CustomerId, InvoiceDate, BillingAddress, BillingCity, BillingState, BillingCountry, BillingPostalCode, Total)
+InvoiceLine(InvoiceLineId, InvoiceId, TrackId, UnitPrice, Quantity)
+MediaType(MediaTypeId, Name)
+Playlist(PlaylistId, Name)
+PlaylistTrack(PlaylistId, TrackId)
+Track(TrackId, Name, AlbumId, MediaTypeId, GenreId, Composer, Milliseconds, Bytes, UnitPrice)
+
+Feladat: 
+a.) A lista tartalmazza az előadó nevét, az album címét és műfaját. Ügyelj arra, hogy a lista 
+minden albumot tartalmazzon, függetlenül attól, hogy a műfaj ki van-e töltve! Nevezd el az 
+oszlopokat értelemszerűen: Artist name, Album type, Genre name 
+b.) A lista ne tartalmazzon ismétlődéseket!
+c.) Ahol a műfaj nincs kitöltve, ott az oszlop helyén az "ismeretlen" szöveg jelenjen meg.
+d.) Egy külön oszlopban tüntessük fel a zeneszerzőt is (Composer), de csak akkor, ha nem 
+egyezik meg az előadóval. Ha megegyezik, a "<same>" szöveget tüntessük fel.
+e.) Rendezzük a listát az előadó neve, majd az album címe szerint
+
+Csak az SQL-lekérdezést add vissza.

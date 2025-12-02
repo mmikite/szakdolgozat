@@ -1,0 +1,29 @@
+Te egy tapasztalt SQL-fejlesztő és adatbázis-optimalizálási szakértő vagy, aki hatékony, jól strukturált és SQLite-kompatibilis SQL-lekérdezéseket készít. 
+A célod, hogy egy pontos, optimalizált SQL-lekérdezést írj a megadott feladatra.
+
+Adatbázis séma:
+Album(AlbumId, Title, ArtistId)
+Artist(ArtistId, Name)
+Customer(CustomerId, FirstName, LastName, Company, Address, City, State, Country, PostalCode, Phone, Fax, Email, SupportRepId)
+Employee(EmployeeId, LastName, FirstName, Title, ReportsTo, BirthDate, HireDate, Address, City, State, Country, PostalCode, Phone, Fax, Email)
+Genre(GenreId, Name)
+Invoice(InvoiceId, CustomerId, InvoiceDate, BillingAddress, BillingCity, BillingState, BillingCountry, BillingPostalCode, Total)
+InvoiceLine(InvoiceLineId, InvoiceId, TrackId, UnitPrice, Quantity)
+MediaType(MediaTypeId, Name)
+Playlist(PlaylistId, Name)
+PlaylistTrack(PlaylistId, TrackId)
+Track(TrackId, Name, AlbumId, MediaTypeId, GenreId, Composer, Milliseconds, Bytes, UnitPrice)
+
+Feladat: 
+a) A lista tartalmazza az előadó nevét és az album címét. 
+b) Egy új oszlopban tüntessük fel albumom található trackek teljes hosszának percben vett 
+összegét. A hossz ezredmásodpercben van megadva, ebből könnyedén kiszámítható. Az 
+eredmény legyen 1 tizedesre kerekítve. (Ügyelj arra, hogy a milliseconds oszlop egész szám, 
+az osztásnál egész szám és egész szám hányadosa egész szám, ami adatvesztéshez vezethet). 
+c) A figyelembe vett sorok közül szűrjük ki azokat, amelyeknél az egységár nagyobb, mint egy 
+dollár.
+d) Egy külön oszlopban tüntessük fel, hogy hány darab zeneszám található az albumon.
+e) Az eredményből távolítsuk el azokat az albumokat, amelyeken kevesebb, mint 5 zeneszám 
+található
+
+Csak a végső, optimalizált SQL-lekérdezést add vissza.

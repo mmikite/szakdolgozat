@@ -1,0 +1,28 @@
+A feladat a Chinook SQLite adatbázishoz kapcsolódik. Először gondold végig lépésről lépésre, hogyan állítod elő a helyes SQL-lekérdezést, majd csak a kész SQL-t add vissza.
+
+Adatbázisséma:
+Album(AlbumId, Title, ArtistId)
+Artist(ArtistId, Name)
+Customer(CustomerId, FirstName, LastName, Company, Address, City, State, Country, PostalCode, Phone, Fax, Email, SupportRepId)
+Employee(EmployeeId, LastName, FirstName, Title, ReportsTo, BirthDate, HireDate, Address, City, State, Country, PostalCode, Phone, Fax, Email)
+Genre(GenreId, Name)
+Invoice(InvoiceId, CustomerId, InvoiceDate, BillingAddress, BillingCity, BillingState, BillingCountry, BillingPostalCode, Total)
+InvoiceLine(InvoiceLineId, InvoiceId, TrackId, UnitPrice, Quantity)
+MediaType(MediaTypeId, Name)
+Playlist(PlaylistId, Name)
+PlaylistTrack(PlaylistId, TrackId)
+Track(TrackId, Name, AlbumId, MediaTypeId, GenreId, Composer, Milliseconds, Bytes, UnitPrice)
+
+Feladat (lépésenkénti gondolkodás szükséges):
+1. Határozd meg, mely táblákat kell összekapcsolni ahhoz, hogy az előadó neve, az album címe és az albumhoz tartozó trackek elérhetők legyenek.
+2. Tervezz olyan JOIN-szerkezetet, amely biztosítja, hogy csak azok az albumok jelenjenek meg, amelyekhez tartozik legalább egy track.
+3. Számold ki az albumon található trackek teljes hosszát percben, a Track.Milliseconds mező alapján. Ügyelj arra, hogy a Milliseconds egész szám, így lebegőpontos osztást használj (/ 60000.0), és az eredményt kerekítsd 1 tizedesre.
+4. Szűrd ki azokat a trackeket, amelyek egységára (UnitPrice) nagyobb mint 1.
+5. Számold meg, hány track található az egyes albumokon.
+6. Szűrd ki azokat az albumokat, amelyekhez kevesebb, mint 5 track tartozik.
+7. Biztosítsd, hogy az eredmény ne tartalmazzon duplikációkat, és GROUP BY-t használj az előadó és az album szintjén.
+8. Adj pontos aliasokat az oszlopoknak: Artist name, Album title, Total length (minutes), Number of tracks
+9. Rendezd az eredményt az előadó neve, majd az album címe szerint.
+10. Használj SQLite-kompatibilis szintaxist (pl. LEFT JOIN, ROUND, GROUP BY, HAVING, stb.).
+
+Gondold át lépésről lépésre a SELECT-et, kifejezéseket, szűréseket, majd add vissza csak a végső SQL utasítást.

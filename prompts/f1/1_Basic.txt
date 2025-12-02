@@ -1,0 +1,10 @@
+Készíts egy SQL-lekérdezést a Chinook adatbázishoz a következő feladat alapján.
+
+Feladat: 
+a.) Kérdezd le azokat a számlákat, amelyek 2009 vagy 2010 első negyedévében lettek kiállítva!
+b.) 2022. március 15-én a dollár árfolyama 337,95 Forint. Egy külön oszlopban tüntesd fel a számla végösszegét forintban, az oszlopot nevezd el Total_HUF névre.
+c.) Egy külön oszlopban tüntesd fel, hogy a számla EU országra szól-e. Ha az ország Argentina, United States, Canada vagy Australia, az oszlop tartalmazza a non-EU kifejezést, egyébként tartalmazza az EU kifejezést. Az oszlop neve legyen "EU".
+d.) Tüntesd fel egy külön oszlopban a számla fizetési esedékességét, amely 8 nap a számla keltétől számítva. Az oszlop neve legyen Due date. 
+e.) Rendezd az eredményt az új esedékesség oszlop szerint csökkenő sorrendbe.
+
+Csak az SQL-lekérdezést add vissza.
